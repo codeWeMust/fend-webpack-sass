@@ -30,6 +30,7 @@
     "sass-loader": "^16.0.7",
     "style-loader": "^4.0.0",
     "terser-webpack-plugin": "^5.3.16",
-    "webpack-dev-server": "^5.2.3"
+    "webpack-dev-server": "^5.2.3",
+    "workbox-webpack-plugin": "^7.4.0"
   }
 }
